@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.DS_Store
+._*
+*.tmp
+.env
+.env.*
+data/
+workspace/
+out/
+snapshots/

@@ -1,0 +1,6 @@
+{
+  "needs": [
+    {"id": "N01", "name_zh": "便携露营照明", "category_ref": "sports_camping_lanterns"},
+    {"id": "N02", "name_zh": "轻量户外座椅", "category_ref": "sports_camping_chairs"}
+  ]
+}

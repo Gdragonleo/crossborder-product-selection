@@ -1,0 +1,5 @@
+# Core statistical scripts (stats_lite, early_line, deep_line, merge_score, boom_forecast, settle, layer2_gap)
+# work with Python 3.10+ standard library only.
+# Install statsmodels + numpy to enable STL seasonal decomposition in layer1_customs and jiu_line (24+ months).
+numpy>=1.26.0
+statsmodels>=0.14.0

@@ -1,0 +1,19 @@
+{
+  "exclude_patterns": ["\\breplacement\\s+battery\\b", "\\bstorage\\s+bag\\s+only\\b"],
+  "forms": [
+    {
+      "id": "F01",
+      "need": "N01",
+      "name_zh": "磁吸充电露营灯",
+      "all": ["\\blantern\\b", "\\bmagnet"],
+      "none": ["\\bstring\\b"]
+    },
+    {
+      "id": "F02",
+      "need": "N01",
+      "name_zh": "伸缩三脚架营地灯",
+      "all": ["\\blantern\\b", "\\btripod\\b"],
+      "none": []
+    }
+  ]
+}
